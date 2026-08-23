@@ -1,8 +1,6 @@
-import 'dart:io';
-
 void main() {
   //task (1)
-  /* Map<String, int> students = {
+  Map<String, int> students = {
     "Ahmed": 85,
     "Mazen": 72,
     "Omar": 90,
@@ -29,10 +27,6 @@ void main() {
 
 
 
-
-
-
-*/
   //task (2)
   /* List<int> numbers = [1, 2, 3, 2, 4, 5, 1, 3, 6, 4];
 
@@ -108,7 +102,7 @@ void main() {
 */
 
   //Task(5)
-  /*List<String> words = [
+ /* List<String> words = [
     "hello", "world", "hello", "dart", "world", "flutter"
   ];
 
@@ -167,4 +161,4 @@ void main() {
   } while (option != 4);
 }
 */
-}
+
